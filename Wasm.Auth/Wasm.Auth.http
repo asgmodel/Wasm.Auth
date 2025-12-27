@@ -1,0 +1,6 @@
+@Wasm.Auth_HostAddress = http://localhost:5015
+
+GET {{Wasm.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
